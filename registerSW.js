@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/mansarifati-pwa/sw.js', { scope: '/mansarifati-pwa/' })})}
